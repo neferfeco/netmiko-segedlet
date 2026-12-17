@@ -1,5 +1,6 @@
 """
 Netmiko bemutató: művelet végzése több eszközön.
+Eszközönként eltérő satlakozási információkkal.
 
 A szkript egymás után, SSH-n keresztül csatlakozik egy-egy Cisco IOS eszközhöz, majd végrehajtja rajtuk ugyanazt a műveletsort:
 - helyi felhasználók létrehozása
